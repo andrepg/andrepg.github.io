@@ -1084,24 +1084,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@intlify/core-base@npm:11.4.13":
-  version: 11.4.13
-  resolution: "@intlify/core-base@npm:11.4.13"
+"@intlify/core-base@npm:11.4.26":
+  version: 11.4.26
+  resolution: "@intlify/core-base@npm:11.4.26"
   dependencies:
-    "@intlify/devtools-types": "npm:11.4.13"
-    "@intlify/message-compiler": "npm:11.4.13"
-    "@intlify/shared": "npm:11.4.13"
-  checksum: 10c0/8d2b926c0ad7e3390d9ca9c4911d0ee0036354c981ca310d4ea42d49f634bb37dfa01b5b6a59638e0c29791efbd3bcf8036792126b02f7206192abcc1d5c8885
+    "@intlify/devtools-types": "npm:11.4.26"
+    "@intlify/message-compiler": "npm:11.4.26"
+    "@intlify/shared": "npm:11.4.26"
+  checksum: 10c0/c5cdf4c52f3cab181343247d0c88067fc09fc2f653d3c8dbeb750c73cc2e7206d022a52d7a9be8552e04f83c47f05a4f4b953a433206eb25aa48b587c945cc18
   languageName: node
   linkType: hard
 
-"@intlify/devtools-types@npm:11.4.13":
-  version: 11.4.13
-  resolution: "@intlify/devtools-types@npm:11.4.13"
+"@intlify/devtools-types@npm:11.4.26":
+  version: 11.4.26
+  resolution: "@intlify/devtools-types@npm:11.4.26"
   dependencies:
-    "@intlify/core-base": "npm:11.4.13"
-    "@intlify/shared": "npm:11.4.13"
-  checksum: 10c0/c3a59581e23ad9aad68327fa3e422425fa59da576013b0a674929a4a1f5c74730ef5257af9f62b16690962a4df8214ba67720f02df75e83eb7ed2f12890e5ed8
+    "@intlify/core-base": "npm:11.4.26"
+    "@intlify/shared": "npm:11.4.26"
+  checksum: 10c0/f7fb149a4ae31386e2bf87afd45d0f73222bb319e086d09cfa96f0f15c6f5f1720db3812963b9604b21ad281f4369970410ba6396cf40710ab33e5d70033dbb1
   languageName: node
   linkType: hard
 
@@ -1115,7 +1115,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@intlify/message-compiler@npm:11.4.13, @intlify/message-compiler@npm:~11.4.2":
+"@intlify/message-compiler@npm:11.4.26":
+  version: 11.4.26
+  resolution: "@intlify/message-compiler@npm:11.4.26"
+  dependencies:
+    "@intlify/shared": "npm:11.4.26"
+    source-map-js: "npm:^1.2.2"
+  checksum: 10c0/48113866759c291b4ae1021a6d5da0569321d5b545c2fc80064bdd381c123ae7a70b0518eb052d228be09b07dadbeec0c9a9b28fd64c4a61d4487c4c5514ae67
+  languageName: node
+  linkType: hard
+
+"@intlify/message-compiler@npm:~11.4.2":
   version: 11.4.13
   resolution: "@intlify/message-compiler@npm:11.4.13"
   dependencies:
@@ -1136,6 +1146,13 @@ __metadata:
   version: 11.4.13
   resolution: "@intlify/shared@npm:11.4.13"
   checksum: 10c0/b0615d8f5a603335f3b134da294e4324a40caf7e54a80b7cedee6136fdafe68b622f98814d75bbbcedbe1911bf7e33f709d1926c982d8b751d5718021812f5d0
+  languageName: node
+  linkType: hard
+
+"@intlify/shared@npm:11.4.26":
+  version: 11.4.26
+  resolution: "@intlify/shared@npm:11.4.26"
+  checksum: 10c0/61e399a5034f345d94c8df7a551e696f51207e196cca5b2340ab2a1767b75f9a9176a5886e5f53886a92a20b1a42479e67f4837431e6aa8803964dc272633911
   languageName: node
   linkType: hard
 
@@ -4951,6 +4968,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"source-map-js@npm:^1.2.2":
+  version: 1.3.0
+  resolution: "source-map-js@npm:1.3.0"
+  checksum: 10c0/c74634dba914a96d6da21a7adb0a9830f5c42d23e9f63ab7d07d13c1668ea152544ae5ea84de0b111e8c7f1830beb6293587c5649c7e896cb06743b23aba4545
+  languageName: node
+  linkType: hard
+
 "source-map-support@npm:~0.5.20":
   version: 0.5.21
   resolution: "source-map-support@npm:0.5.21"
@@ -5548,16 +5572,16 @@ __metadata:
   linkType: hard
 
 "vue-i18n@npm:11":
-  version: 11.4.13
-  resolution: "vue-i18n@npm:11.4.13"
+  version: 11.4.26
+  resolution: "vue-i18n@npm:11.4.26"
   dependencies:
-    "@intlify/core-base": "npm:11.4.13"
-    "@intlify/devtools-types": "npm:11.4.13"
-    "@intlify/shared": "npm:11.4.13"
+    "@intlify/core-base": "npm:11.4.26"
+    "@intlify/devtools-types": "npm:11.4.26"
+    "@intlify/shared": "npm:11.4.26"
     "@vue/devtools-api": "npm:^6.5.0"
   peerDependencies:
     vue: ^3.0.0
-  checksum: 10c0/c06405dcda9b81a623ede882094b6d81fce694e6c77aac10ce97bef8d9120db3ae07a9434b8b5a5efa995f524073ac1edd4ee9627d0b4cf74e6ccb6cacbccc3f
+  checksum: 10c0/33dca2713aebf77d7a429b3e1267ce375fe157ba698dd55635d6855c486d35b0cdbaecc13f45cd6d74492d355d7c65373241f883b1aeecdff40df470af35c392
   languageName: node
   linkType: hard
 
